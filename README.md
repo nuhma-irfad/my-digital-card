@@ -1,7 +1,3 @@
-# my-digital-card
-Personal Digital Business Card
-
-
 # My Digital Business Card
 
 A personal digital business card built using HTML and CSS.
