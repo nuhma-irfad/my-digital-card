@@ -4,133 +4,434 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuhma Irfad | Digital Card</title>
+
+    <meta name="description"
+          content="Meet Nuhma Irfad, Computer Engineering undergraduate at the University of Peradeniya, interested in technology, programming and innovation.">
+
+    <title>Nuhma Irfad | Computer Engineering</title>
 
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+        :root {
+            --background: #0b1220;
+            --surface: #131f32;
+            --surface-light: #1b2b42;
+            --primary: #8bb8ff;
+            --gold: #e7c987;
+            --text: #f3f6fc;
+            --muted: #aab8cc;
+            --border: rgba(255,255,255,0.11);
+        }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #101827, #263b5b);
+            font-family: 'DM Sans', sans-serif;
+            background:
+                radial-gradient(ellipse at 15% 15%, #1c3555 0%, transparent 45%),
+                radial-gradient(ellipse at 85% 85%, #1e3048 0%, transparent 45%),
+                var(--background);
+            color: var(--text);
             min-height: 100vh;
+            padding: 35px 18px;
             display: flex;
-            justify-content: center;
             align-items: center;
-            padding: 20px;
-            color: white;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
         }
 
         .card {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            padding: 40px;
-            border-radius: 20px;
+            background: rgba(19, 31, 50, 0.88);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 55px;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.35);
+            backdrop-filter: blur(16px);
+            animation: appear 0.8s ease both;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .top-line {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 48px;
+        }
+
+        .brand {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--primary);
+        }
+
+        .status {
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .hero {
             text-align: center;
-            max-width: 420px;
-            width: 100%;
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            padding-bottom: 38px;
         }
 
         .avatar {
-            width: 95px;
-            height: 95px;
+            width: 105px;
+            height: 105px;
             border-radius: 50%;
-            background: #8bafff;
-            color: #14213d;
             display: grid;
             place-items: center;
-            font-size: 34px;
-            font-weight: bold;
-            margin: 0 auto 20px;
+            margin: 0 auto 25px;
+            background: linear-gradient(135deg, #9fc5ff, #648ee8);
+            color: #10203a;
+            font-family: 'Playfair Display', serif;
+            font-size: 37px;
+            font-weight: 700;
+            box-shadow: 0 0 35px rgba(139,184,255,0.2);
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 13px;
         }
 
         h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(34px, 6vw, 49px);
             margin-bottom: 12px;
+            letter-spacing: -1px;
         }
 
-        h3 {
-            color: #a9c6ff;
+        .role {
+            color: var(--primary);
             font-size: 16px;
-            margin-bottom: 12px;
+            font-weight: 600;
+            margin-bottom: 10px;
         }
 
-        p {
-            color: #d5deed;
-            line-height: 1.7;
-            margin-bottom: 25px;
+        .university {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .intro {
+            max-width: 510px;
+            margin: auto;
+            color: #c1ccdc;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 5px 0 35px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-heading {
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 17px;
+        }
+
+        .about-text {
+            color: #c1ccdc;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
         }
 
         .tag {
-            display: inline-block;
-            background: rgba(255,255,255,0.12);
-            padding: 8px 12px;
-            border-radius: 20px;
-            margin: 4px;
+            border: 1px solid var(--border);
+            background: var(--surface-light);
+            color: #dce8fa;
+            padding: 10px 15px;
+            border-radius: 8px;
             font-size: 13px;
+            transition: 0.25s ease;
         }
 
-        .linkedin {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 12px 25px;
-            background: #0a66c2;
-            color: white;
-            text-decoration: none;
-            border-radius: 25px;
-            transition: 0.3s;
-        }
-
-        .linkedin:hover {
-            background: #084d91;
+        .tag:hover {
+            border-color: var(--primary);
             transform: translateY(-3px);
         }
 
+        .education {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            background: var(--surface-light);
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .education-icon {
+            font-size: 23px;
+        }
+
+        .education h3 {
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .education p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-top: 35px;
+        }
+
+        .button {
+            text-decoration: none;
+            padding: 13px 23px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.25s ease;
+        }
+
+        .primary-button {
+            background: var(--primary);
+            color: #10203a;
+        }
+
+        .secondary-button {
+            border: 1px solid var(--border);
+            color: var(--text);
+            background: transparent;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.1);
+        }
+
         footer {
-            margin-top: 25px;
-            color: #a9b9d0;
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
             font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 18px 12px;
+            }
+
+            .card {
+                padding: 30px 22px;
+                border-radius: 18px;
+            }
+
+            .top-line {
+                margin-bottom: 35px;
+            }
+
+            .hero {
+                padding-bottom: 28px;
+            }
+
+            .avatar {
+                width: 85px;
+                height: 85px;
+                font-size: 30px;
+            }
+
+            .intro {
+                font-size: 14px;
+            }
+
+            .button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation: none !important;
+                transition: none !important;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <div class="card">
+    <main class="container">
 
-        <div class="avatar">NI</div>
+        <article class="card">
 
-        <h1>Nuhma Irfad</h1>
+            <header class="top-line">
+                <span class="brand">NI. / PORTFOLIO</span>
+                <span class="status">● OPEN TO LEARNING</span>
+            </header>
 
-        <h3>Computer Engineering Undergraduate</h3>
+            <section class="hero">
 
-        <p>
-            University of Peradeniya<br>
-            Passionate about technology, programming
-            and continuous learning.
-        </p>
+                <div class="avatar" aria-label="Nuhma Irfad initials">
+                    NI
+                </div>
 
-        <div>
-            <span class="tag">Web Development</span>
-            <span class="tag">Programming</span>
-            <span class="tag">Computer Engineering</span>
-            <span class="tag">Problem Solving</span>
-        </div>
+                <p class="eyebrow">Hello, I'm</p>
 
-        <a class="linkedin"
-           href="https://www.linkedin.com/in/nuhma-irfad-89ab72351"
-           target="_blank">
-           Connect on LinkedIn
-        </a>
+                <h1>Nuhma Irfad</h1>
 
-        <footer>
-            Learning. Building. Growing.
-        </footer>
+                <p class="role">
+                    Computer Engineering Undergraduate
+                </p>
 
-    </div>
+                <p class="university">
+                    University of Peradeniya
+                </p>
+
+                <p class="intro">
+                    Curious about technology, passionate about programming,
+                    and motivated to understand how things work.
+                    Learning, building and growing one step at a time.
+                </p>
+
+            </section>
+
+            <div class="divider"></div>
+
+            <section class="section">
+
+                <h2 class="section-heading">01 / About Me</h2>
+
+                <p class="about-text">
+                    I am a Computer Engineering undergraduate exploring
+                    the world of software, electronics and technology.
+                    I enjoy learning new concepts, solving problems and
+                    turning ideas into practical projects.
+                </p>
+
+            </section>
+
+            <section class="section">
+
+                <h2 class="section-heading">02 / Areas of Interest</h2>
+
+                <div class="interests">
+                    <span class="tag">Web Development</span>
+                    <span class="tag">Programming</span>
+                    <span class="tag">Computer Engineering</span>
+                    <span class="tag">Electronics</span>
+                    <span class="tag">Problem Solving</span>
+                    <span class="tag">Technology</span>
+                </div>
+
+            </section>
+
+            <section class="section">
+
+                <h2 class="section-heading">03 / Education</h2>
+
+                <div class="education">
+                    <div class="education-icon" aria-hidden="true">🎓</div>
+
+                    <div>
+                        <h3>University of Peradeniya</h3>
+                        <p>
+                            Undergraduate<br>
+                            Computer Engineering
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="section">
+
+                <h2 class="section-heading">04 / Let's Connect</h2>
+
+                <p class="about-text">
+                    Interested in technology, collaboration and
+                    continuous learning? Let's connect.
+                </p>
+
+                <div class="buttons">
+
+                    <a class="button primary-button"
+                       href="https://www.linkedin.com/in/nuhma-irfad-89ab72351"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Connect on LinkedIn ↗
+                    </a>
+
+                    <a class="button secondary-button"
+                       href="https://github.com/nuhma-irfad"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Explore GitHub ↗
+                    </a>
+
+                </div>
+
+            </section>
+
+            <footer>
+                LEARNING. BUILDING. GROWING.
+                <br><br>
+                © 2026 Nuhma Irfad
+            </footer>
+
+        </article>
+
+    </main>
 
 </body>
 </html>
