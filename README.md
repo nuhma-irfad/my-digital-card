@@ -1,11 +1,5 @@
 
-# Nuhma Irfad | Digital Business Card
-
-<p align="center">
-  <img src="screenshots/digital-card-preview.png"
-       alt="Nuhma Irfad Digital Card"
-       width="750">
-</p>
+# 💜 Nuhma Irfad | Digital Business Card
 
 <h3 align="center">
   A Personal Introduction to My Engineering Journey
@@ -13,7 +7,7 @@
 
 <p align="center">
   <a href="https://nuhma-irfad.github.io/my-digital-card/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-8bb8ff?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-B9A2F5?style=for-the-badge">
   </a>
   <a href="https://github.com/nuhma-irfad">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
@@ -25,63 +19,63 @@
 
 ---
 
-## About the Project
+## ✨ About the Project
 
-My Digital Business Card is a personal web development project
-created to introduce my academic background, technical interests
-and professional identity.
+My Digital Business Card is a personal web development project designed to introduce my academic background, technical interests and professional identity.
 
-It is one of my first steps in building my online engineering portfolio.
+It represents one of my first steps in building my online engineering portfolio.
 
-## Features
+## 🚀 Features
 
 - Personal introduction and profile
 - Academic background
-- Technical areas of interest
+- Technical interests
 - LinkedIn and GitHub connections
-- Responsive layout for mobile and desktop
-- Modern dark interface with subtle animations
+- Responsive design
+- Modern purple-themed interface
+- Smooth animations and interactive elements
 
-## Technologies
+## 🛠️ Technologies Used
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat&logo=githubpages&logoColor=white">
-</p>
+- HTML5
+- CSS3
+- Git and GitHub
+- GitHub Pages
 
-## Run Locally
+## 🎨 Design
 
-1. Clone this repository:
+The interface features a midnight-plum background, lavender accents, elegant typography and a modern glass-inspired layout.
 
-   ```bash
-   git clone https://github.com/nuhma-irfad/my-digital-card.git
-   ```
+## 🌐 Live Demo
 
-2. Open the project folder.
+**[Visit My Digital Card](https://nuhma-irfad.github.io/my-digital-card/)**
 
-3. Open `index.html` in your browser.
+## 💻 Run Locally
 
-## Live Website
+Clone the repository:
 
-[Visit My Digital Card](https://nuhma-irfad.github.io/my-digital-card/)
+```bash
+git clone https://github.com/nuhma-irfad/my-digital-card.git
+```
 
-## Developer
+Open the project folder and launch `index.html` in your browser.
+
+## 👩‍💻 Developer
 
 **Nuhma Irfad**
 
 Computer Engineering Undergraduate  
 University of Peradeniya
 
-[GitHub](https://github.com/nuhma-irfad) |
-[LinkedIn](https://www.linkedin.com/in/nuhma-irfad-89ab72351)
+- [GitHub](https://github.com/nuhma-irfad)
+- [LinkedIn](https://www.linkedin.com/in/nuhma-irfad-89ab72351)
 
 ---
 
 <p align="center">
-  Learning. Building. Growing.
+  <b>Learning. Building. Growing.</b>
 </p>
 
 <p align="center">
-  <i>Completed – Version 1.0 | Design Upgrade – Version 2.0</i>
+  Completed Version 1.0 | Professional Redesign Version 2.0
 </p>
